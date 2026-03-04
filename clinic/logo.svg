@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 100" fill="none">
+  <!-- Ícone Quadrado -->
+  <rect x="0" y="5" width="90" height="90" rx="4" fill="#00AEEF"/>
+  
+  <!-- Símbolo: Coração/Pessoa Abraçada (Estilizado) -->
+  <path d="M45 25C49 25 51 23 51 20C51 17 49 15 45 15C41 15 39 17 39 20C39 23 41 25 45 25Z" fill="white"/>
+  <path d="M45 32C33 32 24 39 24 50C24 63 38 75 45 79C52 75 66 63 66 50C66 39 57 32 45 32ZM45 71C42 69 32 60 32 50C32 45 35 40 45 40C55 40 58 45 58 50C58 60 48 69 45 71Z" fill="white"/>
+  <!-- Braços/Abraço -->
+  <path d="M34 52C34 52 38 56 45 56C52 56 56 52 56 52" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Texto Principal: clínicas CMP -->
+  <text x="110" y="55" fill="#00AEEF" font-family="'Poppins', sans-serif" font-weight="800" font-size="52" letter-spacing="-1">clínicas CMP</text>
+  
+  <!-- Texto Secundário: Centro Médico da Praça -->
+  <text x="112" y="88" fill="#00AEEF" font-family="'Poppins', sans-serif" font-weight="600" font-size="24" letter-spacing="0">Centro Médico da Praça</text>
+  
+  <!-- Acento no "í" -->
+  <rect x="157" y="15" width="6" height="12" fill="#00AEEF" transform="rotate(10 160 21)"/>
+</svg>

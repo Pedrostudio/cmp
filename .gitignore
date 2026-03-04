@@ -1,0 +1,12 @@
+# System files
+.claude/
+.DS_Store
+Thumbs.db
+
+# Backup and trash
+*.zip
+* - Cópia/
+* - Cópia (2)/
+
+# Log files
+*.log

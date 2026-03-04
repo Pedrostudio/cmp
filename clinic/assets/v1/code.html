@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mediva - Committed to Your Health</title>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            mediva: {
+              primary: '#6366f1',
+              dark: '#1e293b',
+              light: '#f8fafc'
+            }
+          },
+          borderRadius: {
+            '4xl': '2rem',
+          }
+        }
+      }
+    }
+  </script>
+<!-- Custom Styles for Gradient and Specific UI Elements -->
+<style data-purpose="custom-gradients">
+    .hero-gradient-bg {
+      background: radial-gradient(at 0% 0%, #a5c7fb 0%, transparent 50%),
+                  radial-gradient(at 50% 0%, #e8d5f5 0%, transparent 50%),
+                  radial-gradient(at 100% 0%, #fbcfe8 0%, transparent 50%),
+                  radial-gradient(at 0% 100%, #e0e7ff 0%, transparent 50%),
+                  radial-gradient(at 100% 100%, #fae8ff 0%, transparent 50%);
+      background-color: #f8fafc;
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.45);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.5);
+    }
+    .play-button-overlay {
+      background: rgba(0, 0, 0, 0.2);
+      backdrop-filter: blur(4px);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 font-sans antialiased text-slate-900">
+<!-- BEGIN: MainHeader -->
+<header class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+<nav class="flex items-center justify-between">
+<!-- Logo Section -->
+<div class="flex items-center gap-2" data-purpose="brand-logo">
+<div class="w-8 h-8 bg-indigo-500 rounded-full flex items-center justify-center">
+<svg class="h-5 w-5 text-white" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+</div>
+<span class="text-2xl font-bold text-indigo-900 tracking-tight">Mediva</span>
+</div>
+<!-- Navigation Links -->
+<div class="hidden md:flex items-center space-x-8" data-purpose="navigation-links">
+<a class="text-indigo-600 font-medium bg-indigo-50/80 px-4 py-1.5 rounded-full" href="#">Home</a>
+<a class="text-slate-600 hover:text-indigo-600 font-medium transition-colors" href="#">About</a>
+<a class="text-slate-600 hover:text-indigo-600 font-medium transition-colors" href="#">Services</a>
+<a class="text-slate-600 hover:text-indigo-600 font-medium transition-colors" href="#">Doctors</a>
+<a class="text-slate-600 hover:text-indigo-600 font-medium transition-colors" href="#">Appointments</a>
+<a class="text-slate-600 hover:text-indigo-600 font-medium transition-colors" href="#">Contact</a>
+</div>
+<!-- Auth Buttons -->
+<div class="flex items-center gap-4" data-purpose="auth-actions">
+<button class="px-6 py-2 rounded-full border border-slate-300 text-slate-700 font-medium hover:bg-slate-50 transition-all">Sign up</button>
+<button class="px-6 py-2 rounded-full bg-slate-900 text-white font-medium hover:bg-slate-800 transition-all">Login</button>
+</div>
+</nav>
+</header>
+<!-- END: MainHeader -->
+<!-- BEGIN: HeroSection -->
+<main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-20">
+<!-- Hero Content Container with Gradient -->
+<section class="hero-gradient-bg rounded-[3rem] p-8 md:p-16 lg:p-20 text-center relative overflow-hidden shadow-xl" data-purpose="hero-banner">
+<!-- Headline and Description -->
+<div class="max-w-4xl mx-auto mb-12">
+<h1 class="text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-[1.1] mb-6 tracking-tight">
+          Committed to Your Health and Lifelong Care
+        </h1>
+<p class="text-lg md:text-xl text-white/80 font-medium max-w-2xl mx-auto leading-relaxed">
+          Trusted care from experienced professionals — accessible, compassionate, and always nearby to support your health and well-being.
+        </p>
+</div>
+<!-- CTA Buttons -->
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16" data-purpose="hero-cta">
+<button class="bg-white text-slate-900 px-8 py-4 rounded-full font-semibold flex items-center gap-2 shadow-lg hover:shadow-xl transition-all bg-white text-slate-900 px-8 py-4 rounded-full font-semibold flex items-center justify-center shadow-md hover:shadow-lg transition-all"><svg class="h-5 w-5 mr-2" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2zm-7 5h5v5h-5z"></path></svg> Book Appointment</button>
+<button class="bg-transparent text-white border border-white/60 px-8 py-4 rounded-full font-semibold flex items-center justify-center gap-2 hover:bg-white/10 transition-all">
+          See How It Works
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+</div>
+<!-- Feature Image Cards Row -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8" data-purpose="feature-cards">
+<!-- Left Card -->
+<div class="relative rounded-[2.5rem] overflow-hidden aspect-[4/5] shadow-lg group">
+<img alt="Doctor with Monitor" class="w-full h-full object-cover" src="{{DATA:IMAGE:IMAGE_2}}" style="object-position: 15% center;"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<button class="play-button-overlay w-14 h-14 rounded-full flex items-center justify-center text-white/90 group-hover:scale-110 transition-transform">
+<svg class="h-6 w-6 ml-1" fill="currentColor" viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+</button>
+</div>
+<div class="absolute bottom-6 left-6 right-6">
+<div class="glass-card p-5 rounded-3xl text-left text-slate-800">
+<p class="text-sm font-bold">1,000+ Active Patients</p>
+<p class="text-xs text-slate-600">Our Smile, Our Mission</p>
+</div>
+</div>
+</div>
+<!-- Middle Card -->
+<div class="relative rounded-[2.5rem] overflow-hidden aspect-[4/5] shadow-lg group">
+<img alt="Doctors Discussing" class="w-full h-full object-cover" src="{{DATA:IMAGE:IMAGE_2}}" style="object-position: center;"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<button class="play-button-overlay w-14 h-14 rounded-full flex items-center justify-center text-white/90 group-hover:scale-110 transition-transform">
+<svg class="h-6 w-6 ml-1" fill="currentColor" viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+</button>
+</div>
+<div class="absolute bottom-6 left-6 right-6">
+<div class="glass-card p-5 rounded-3xl text-left text-slate-800 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<div class="relative w-12 h-12 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90">
+<circle cx="24" cy="24" fill="transparent" r="20" stroke="rgba(0,0,0,0.1)" stroke-width="4"></circle>
+<circle class="text-slate-800" cx="24" cy="24" fill="transparent" r="20" stroke="currentColor" stroke-dasharray="125.6" stroke-dashoffset="25" stroke-width="4"></circle>
+</svg>
+<span class="absolute text-[10px] font-bold">98%</span>
+</div>
+<div>
+<p class="text-xs font-bold">98%</p>
+<p class="text-[10px] text-slate-600">Successful Diagnosis</p>
+</div>
+</div>
+<div class="w-8 h-8 rounded-full border border-slate-300 flex items-center justify-center">
+<svg class="h-4 w-4 text-slate-800" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Card -->
+<div class="relative rounded-[2.5rem] overflow-hidden aspect-[4/5] shadow-lg group">
+<img alt="Consultation" class="w-full h-full object-cover" src="{{DATA:IMAGE:IMAGE_2}}" style="object-position: 85% center;"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<button class="play-button-overlay w-14 h-14 rounded-full flex items-center justify-center text-white/90 group-hover:scale-110 transition-transform">
+<svg class="h-6 w-6 ml-1" fill="currentColor" viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+</button>
+</div>
+<div class="absolute bottom-6 left-6 right-6">
+<div class="glass-card p-5 rounded-3xl text-left text-slate-800 flex items-center gap-3">
+<div class="flex -space-x-3">
+<div class="w-9 h-9 rounded-full border-2 border-white overflow-hidden bg-slate-200"></div>
+<div class="w-9 h-9 rounded-full border-2 border-white overflow-hidden bg-slate-300"></div>
+<div class="w-9 h-9 rounded-full border-2 border-white overflow-hidden bg-slate-400"></div>
+</div>
+<div>
+<p class="text-sm font-bold">20,000+ appointments</p>
+<p class="text-xs text-slate-600">Your Smile, Our Mission</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- END: HeroSection -->
+<!-- BEGIN: SecondaryHeader -->
+<section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16" data-purpose="intro-text">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+<h2 class="text-3xl md:text-5xl font-bold text-slate-900 leading-tight">
+        The Best Quality Service<br/>You Can Get
+      </h2>
+<p class="text-slate-500 max-w-md">
+        Trusted care from experienced professionals — accessible, compassionate, and always nearby to support your health and well-being.
+      </p>
+</div>
+</section>
+<!-- END: SecondaryHeader -->
+</body></html><!-- MISSING_IMAGES:
+- Doctor looking at monitor for left feature card
+- Two doctors discussing for middle feature card
+- Patient talking to doctor for right feature card
+- User avatar 1 for right card overlay
+- User avatar 2 for right card overlay
+- User avatar 3 for right card overlay
+-->

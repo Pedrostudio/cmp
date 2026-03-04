@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínicas CMP - Centro Médico da Praça</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, .font-poppins {
+            font-family: 'Poppins', sans-serif;
+        }
+        /* Updated to Brand Blue #00AEEF */
+        .hero-gradient {
+            background: linear-gradient(135deg, #00AEEF 0%, #0072bc 100%);
+        }
+        .cta-gradient {
+            background: linear-gradient(135deg, #00AEEF, #0084ca);
+        }
+
+        /* New Doctor Card Styles */
+        .doctor-gradient {
+            background: linear-gradient(135deg, #00AEEF 0%, #06b6d4 100%);
+        }
+        .mask-image-r {
+            mask-image: linear-gradient(to right, black 80%, transparent 100%);
+            -webkit-mask-image: linear-gradient(to right, black 80%, transparent 100%);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .animate-view-entry {
+            animation: fadeInUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+        
+        .animate-fade-in {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+
+        /* Micro-interactions with Brand Blue */
+        .nav-link-active {
+            color: #00AEEF;
+            position: relative;
+        }
+        .nav-link-active::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: #00AEEF;
+            border-radius: 2px;
+        }
+        
+        /* ── Scroll-in animations ── */
+        @keyframes fadeInBlurUp {
+            from { opacity: 0; filter: blur(10px); transform: translateY(28px); }
+            to   { opacity: 1; filter: blur(0);    transform: translateY(0); }
+        }
+        .ob { opacity: 0; }
+        .ob.iv { animation: fadeInBlurUp 0.65s ease forwards; }
+
+        /* Custom Scrollbar */
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #00AEEF;
+            border-radius: 10px;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.564.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom": "https://esm.sh/react-dom@^19.2.4"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-white text-gray-800">
+    <div id="root"></div>
+<script>
+  (function() {
+    var obs = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          var el = entry.target;
+          var delay = parseInt(el.dataset.delay || '0');
+          setTimeout(function() { el.classList.add('iv'); }, delay);
+          obs.unobserve(el);
+        }
+      });
+    }, { threshold: 0.10 });
+
+    function observe() {
+      document.querySelectorAll('.ob:not(.iv)').forEach(function(el) { obs.observe(el); });
+    }
+
+    var mo = new MutationObserver(observe);
+    mo.observe(document.body, { childList: true, subtree: true });
+    observe();
+  })();
+</script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

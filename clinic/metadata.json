@@ -1,0 +1,7 @@
+{
+  "name": "Remix: ClinicasCMP ",
+  "description": "Website oficial das Clínicas CMP - Centro Médico da Praça. Cuidados de saúde de excelência em Portugal com foco em proximidade e humanização.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
